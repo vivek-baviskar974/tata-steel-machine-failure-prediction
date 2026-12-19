@@ -3,7 +3,7 @@
 I built this project to predict machine failures from industrial sensor logs before a breakdown actually stops the line. Most runs in the plant are normal, so the real challenge here is catching rare failures without flooding the maintenance team with false alerts.
 
 ## Link
-- Colab Notebook: [Open in Google Colab](https://colab.research.google.com/drive/1bc73Ce9aKnaQFGbe4ZUWG1BuREoLyr8u?usp=sharing)
+- Colab Notebook: [Open in Google Colab](https://drive.google.com/file/d/1OGoC05_oSsugSbxOS13Zho0rfLBDNqoM/view?usp=sharing)
 
 ## About the Data
 The dataset is split into `data/train.csv` (136,429 labeled rows) and `data/test.csv` (90,954 unlabeled rows). Both files have zero missing values.
